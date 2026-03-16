@@ -1,0 +1,438 @@
+@charset "UTF-8";
+/**
+* Eric Meyer's Reset CSS v2.0
+*/
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video, input, textarea {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  font-size: 100%;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, menu, nav, section, time {
+  display: block;
+}
+
+body {
+  line-height: 1;
+  color: black;
+  background: white;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+  content: '';
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* meyerweb css reset end */
+
+textarea:focus, input:focus {
+  outline: 0;
+}
+
+input {
+  border-width: 0;
+}
+
+em {
+  font-style: italic;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.group:before,
+.group:after {
+  content: " ";
+  display: table;
+}
+
+.group:after {
+  clear: both;
+}
+
+.group {
+  zoom: 1; /* ie 6/7 */
+}
+
+embed,
+img,
+object,
+video {
+  max-width: 100%;
+}
+sup {
+  font-size: 58.3%;
+  vertical-align: text-top;
+}
+sub {
+  font-size: 58.3%;
+  vertical-align: text-bottom;
+}
+.no-space-between-inline-blocks {
+  *letter-spacing: normal; /*reset IE < 8*/
+  letter-spacing: -0.31em; /*webkit*/
+  word-spacing: -0.43em; /*IE < 8 && gecko*/
+}
+/*restore spacing on inner elements*/
+.no-space-between-inline-blocks > * {
+  letter-spacing: normal;
+  word-spacing: normal;
+}
+.displace {
+  left: -5000px;
+  position: absolute;
+}
+html {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+*,
+*:after,
+*:before {
+  -webkit-box-sizing: inherit;
+  -moz-box-sizing: inherit;
+  box-sizing: inherit;
+}
+html {
+  font-size: 16px;
+}
+body {
+  min-width: 950px;
+  color: #000000;
+  font-size: 0.75rem; /* 12px / 16px = 0.75rem */
+  font-style: normal;
+  font-weight: normal;
+  letter-spacing: 0;
+  text-decoration: none;
+}
+.global_container_ {
+  float: none;
+  height: auto;
+  margin: 0 auto;
+  padding: 24px 0 53px;
+  position: relative;
+  width: 100%; /* 1000px / 1000px = 100% */
+  background: #ffffff center 0;
+  background-position: center top;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+}
+.kartochka-tovara {
+  margin: 0 auto;
+  position: relative;
+  width: 950px;
+}
+.col {
+  float: left;
+  position: relative;
+  width: 460px;
+}
+.kartinki {
+  overflow: hidden;
+  position: relative;
+}
+.col-2 {
+  float: left;
+  margin: 0 30px 0 0;
+  position: relative;
+  width: 90px;
+}
+.sloi-48-kopiya {
+  display: block;
+}
+.sloi-49 {
+  display: block;
+  margin: 30px 0 0;
+}
+.sloi-50 {
+  display: block;
+  margin: 30px 0 0;
+}
+.sloi-48 {
+  float: left;
+}
+.next {
+  margin: -13px 0 0 24px;
+  padding: 11px 0;
+  position: relative;
+  width: 42px;
+  border: 1px solid rgba(222, 222, 222, 0.6); /*stroke*/
+}
+.layer-91-copy {
+  display: block;
+  margin: 0 auto;
+}
+.col-5 {
+  float: right;
+  margin: 56px 16px 0 0;
+  position: relative;
+  width: 414px;
+}
+.text {
+  display: block;
+  position: relative;
+}
+.text-2 {
+  display: block;
+  margin: 21px 0 0;
+  position: relative;
+}
+.cena {
+  margin: 55px 0 0;
+  position: relative;
+}
+.text-3 {
+  float: left;
+}
+.text-4 {
+  float: left;
+  margin: 0 0 0 9px;
+}
+.text-5 {
+  float: left;
+  margin: 0 0 0 35px;
+}
+.gruppa-12 {
+  margin: 19px 0 0;
+  min-height: 65px;
+  padding: 15px 22px;
+  position: relative;
+  background: #f4f4f4;
+}
+.row {
+  position: relative;
+}
+.layer-99 {
+  float: left;
+  margin: 0 15px 0 0;
+}
+.text-6 {
+  float: left;
+  margin: 1px 0 0;
+}
+.row-2 {
+  margin: 11px 0 0;
+  position: relative;
+}
+.layer-100 {
+  float: left;
+  margin: 0 12px 0 0;
+}
+.text-7 {
+  float: left;
+  margin: 2px 0 0;
+}
+.row-3 {
+  margin: 50px 0 0;
+  position: relative;
+}
+.v-magazin {
+  float: left;
+  margin: 0 23px 0 0;
+  padding: 15px 0 14px;
+  position: relative;
+  width: 165px;
+  background: #006be5;
+}
+.text-8 {
+  display: block;
+  margin: 0 auto;
+}
+.v-izbrannoe {
+  float: left;
+  padding: 13px 0 12px;
+  position: relative;
+  width: 165px;
+  border: 2px solid #d9d9d9; /*stroke*/
+  background: #ffffff;
+  -moz-background-clip: padding;
+  -webkit-background-clip: padding-box;
+  background-clip: padding-box; /*Will not allow bg color to leak outside borders*/
+}
+.text-9 {
+  display: block;
+  margin: 0 auto;
+}
+.text-10 {
+  display: block;
+  margin: 42px 0 0;
+  position: relative;
+}
+.podelitsya {
+  margin: 35px 0 0;
+  position: relative;
+}
+.podelitsya-2 {
+  float: left;
+  margin: 10px 0 0;
+}
+.soc-ikonki-kopiya {
+  float: left;
+  margin: 0 0 0 23px;
+  position: relative;
+  width: 150px;
+}
+.soc-ikonki-kopiya > * {
+  float: left;
+  margin: 0 10px 0 0;
+}
+.soc-ikonki-kopiya > *:last-child {
+  margin-right: 0 !important;
+}
+.ellips-5-holder {
+  padding: 8px 0;
+  position: relative;
+  width: 30px;
+  border: 2px solid #d9d9d9; /*stroke*/
+  -webkit-border-radius: 15px;
+  -moz-border-radius: 15px;
+  border-radius: 15px;
+  background: #ffffff;
+  -moz-background-clip: padding;
+  -webkit-background-clip: padding-box;
+  background-clip: padding-box; /*Will not allow bg color to leak outside borders*/
+}
+.vektornyi-smart-obekt {
+  display: block;
+  margin: 0 auto;
+}
+.ellips-5-kopiya-2-holder {
+  padding: 8px 0 7px;
+  position: relative;
+  width: 30px;
+  border: 2px solid #d9d9d9; /*stroke*/
+  -webkit-border-radius: 15px;
+  -moz-border-radius: 15px;
+  border-radius: 15px;
+  background: #ffffff;
+  -moz-background-clip: padding;
+  -webkit-background-clip: padding-box;
+  background-clip: padding-box; /*Will not allow bg color to leak outside borders*/
+}
+.vektornyi-smart-obekt-2 {
+  display: block;
+  margin: 0 auto;
+}
+.ellips-5-kopiya-3-holder {
+  padding: 7px 0;
+  position: relative;
+  width: 30px;
+  border: 2px solid #d9d9d9; /*stroke*/
+  -webkit-border-radius: 15px;
+  -moz-border-radius: 15px;
+  border-radius: 15px;
+  background: #ffffff;
+  -moz-background-clip: padding;
+  -webkit-background-clip: padding-box;
+  background-clip: padding-box; /*Will not allow bg color to leak outside borders*/
+}
+.vektornyi-smart-obekt-3 {
+  display: block;
+  margin: 0 auto;
+}
+.ellips-5-kopiya-4-holder {
+  padding: 8px 0;
+  position: relative;
+  width: 30px;
+  border: 2px solid #d9d9d9; /*stroke*/
+  -webkit-border-radius: 15px;
+  -moz-border-radius: 15px;
+  border-radius: 15px;
+  background: #ffffff;
+  -moz-background-clip: padding;
+  -webkit-background-clip: padding-box;
+  background-clip: padding-box; /*Will not allow bg color to leak outside borders*/
+}
+.vektornyi-smart-obekt-4 {
+  display: block;
+  margin: 0 auto;
+}
+.vsego-podelilos {
+  float: left;
+  margin: 0 0 0 11px;
+  padding: 10px 10px 9px;
+  position: relative;
+  width: 45px;
+  background: url(images/pryamougolnik_18.png) no-repeat;
+}
+.text-11 {
+  display: block;
+  left: 3px;
+  margin: 0 auto;
+  position: relative;
+}
+
+
+/* Убедитесь, что изображения имеют одинаковую ширину и высоту */
+.sloi-48, .sloi-49, .sloi-50 {
+  transition: transform 0.3s ease;
+  width: 340px; /* Ширина изображений */
+  height: 492px; /* Высота изображений */
+  object-fit: cover; /* Обрезаем изображение, сохраняя пропорции */
+}
+
+/* Увеличение изображений при наведении */
+.sloi-48:hover, .sloi-49:hover, .sloi-50:hover {
+  transform: scale(1.1);
+}
+/* Миниатюры изображений */
+.col-2 img {
+  width: 80px; /* Ширина миниатюр */
+  height: 120px; /* Высота миниатюр */
+  object-fit: cover; /* Обрезаем миниатюры, сохраняя пропорции */
+  cursor: pointer;
+}
+
+
+/* Стили для миниатюр при наведении, чтобы при наведении на миниатюры, изображение изменялось */
+.col-2 img:hover {
+  opacity: 0.7; /* Применяем эффект прозрачности для миниатюр */
+}
+
+
+
+
+
+
